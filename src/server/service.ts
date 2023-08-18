@@ -1,0 +1,2 @@
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import type {Server as HttpServer} from 'node:http';import {Server as SocketServer} from 'socket.io';import {attachHub} from './realtime.js';import {z} from 'zod';import {openDatabase,type Database} from './database.js';import {runtime,audit,uid,fail,hash,type Route} from './runtime.js';
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
