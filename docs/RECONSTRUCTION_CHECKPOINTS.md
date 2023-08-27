@@ -124,3 +124,4 @@ Generated retrospective labels, not contemporaneous work reports. Intermediate t
 - 120: 2023-08-27T15:32:42+02:00 — generated curriculum checkpoint
 - 121: 2023-08-27T19:48:59+02:00 — generated curriculum checkpoint
 - 122: 2023-08-27T20:24:44+02:00 — generated curriculum checkpoint
+- 123: 2023-08-27T20:30:40+02:00 — generated curriculum checkpoint
