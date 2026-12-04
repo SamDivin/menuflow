@@ -1,6 +1,6 @@
 # MenuFlow
 
-> **Current repository status:** Public personal repository [SamDivin/menuflow](https://github.com/SamDivin/menuflow). [Publication and timeline provenance](docs/PUBLICATION.md). Earlier pending-publication notes below are retained local-handover snapshots, superseded by this record.
+**Repository:** [menuflow](https://github.com/SamDivin/menuflow) · **Public** · [Publication & timeline provenance](docs/PUBLICATION.md)
 
 **Month 20 · Aug 2023 curriculum · verified retrospective implementation**
 
@@ -64,6 +64,3 @@ The image uses the checked-in verified static frontend; use `npm run build` befo
 
 See [architecture](docs/ARCHITECTURE.md), [test evidence](docs/TEST_EVIDENCE.md), [history provenance](docs/HISTORY_PROVENANCE.md).
 
-## Current publication state
-
-Implemented and verified locally. Q3 remote publication is pending fresh authentication; no remote, Public PR or closed Issue is claimed until its API result is recorded. Planned personal visibility: **Public**, owner `SamDivin`, no organization.
